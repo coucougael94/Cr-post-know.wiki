@@ -27,15 +27,22 @@ Located 6km00 away from a C, the case shows a paradox : the wind react with buil
 ![image](https://github.com/user-attachments/assets/c291a21a-bb92-4695-8a59-ba60e0727d89)
 Figure 2 : Case 1 - yellow is epidemilogic case, in blue is a C
 
+
+
 ![image](https://github.com/user-attachments/assets/8fad5a0b-fb73-4675-9300-0be8227a3ef7)
+
 Figure 3 : Case 1 - yellow is epidemilogic case, in blue is a C
 
 ### Case 2
 Same as Case 1 but located 53.9km away. Note many things : the C was built after the first case, suggesting a false interpretation, or that High tension cable (figure 5) change the source to interpret.
 ![image](https://github.com/user-attachments/assets/ef9b1937-336a-48f5-b191-e343876b0785)
+
 Figure 4 : Case 2 - 53.9km away but parallele
 
+
+
 ![image](https://github.com/user-attachments/assets/1bb1e3c9-df7e-4d1b-88aa-66e184cf7530)
+
 Figure 5 : Case 2 - changing the C to interpret, melt the high lines into mind (high lines are 400meters away the epidemic road, it represent a gap of 800meters of the two high voltage line colony)
 
 
