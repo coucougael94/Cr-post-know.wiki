@@ -44,7 +44,12 @@ Figure 4 : Case 2 - 53.9km away but parallele
 ![image](https://github.com/user-attachments/assets/1bb1e3c9-df7e-4d1b-88aa-66e184cf7530)
 
 Figure 5 : Case 2 - changing the C to interpret, melt the high lines into mind (high lines are 400meters away the epidemic road, it represent a gap of 800meters of the two high voltage line colony)
+"à plus d’un kilomètre des lignes à haute tension, dans lesquelles il n’y a
+aucune variation de charge électromagnétique, qui y ont toujours vécu et pour
+laquelle, certains épidémiologistes nous suggèrent que c’est la ligne à haute
+tension qui pourrait être la cause d’une leucémie infantile" = https://www.senat.fr/rap/r08-477/r08-4771.pdf
 
 
 ## Conclusion
 App / soft, built for Android>10 and WINDows.
+Partisant de la cosmologie inhomogene, l'expansion de l'univers est un dogme.
